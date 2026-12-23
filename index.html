@@ -1,0 +1,1530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stacko — Privacy Policy &amp; Official Legal Disclosure</title>
+  <meta
+    name="description"
+    content="Official Privacy Policy, Google Play Data Safety disclosure, and app overview for Stacko (com.stacko) by Blue Sky Technologies. Contact: blueskytechnologies06@gmail.com"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --bg-dark: #0e1026;
+      --bg-main: #151833;
+      --bg-card: #1b2044;
+      --bg-surface: #242a55;
+      --border-subtle: #2f3768;
+      --border-accent: #ffd166;
+      --primary: #ffd166;
+      --primary-deep: #f4b936;
+      --primary-glow: rgba(255, 209, 102, 0.24);
+      --accent: #06d6a0;
+      --accent-glow: rgba(6, 214, 160, 0.2);
+      --coral: #ff6b6b;
+      --blue: #4d7cfe;
+      --success: #10b981;
+      --success-bg: rgba(16, 185, 129, 0.14);
+      --warn: #f59e0b;
+      --warn-bg: rgba(245, 158, 11, 0.15);
+      --text-main: #f8fafc;
+      --text-muted: #b8bfe3;
+      --text-dim: #7e87b8;
+      --font-stack: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+        'Helvetica Neue', Arial, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    section,
+    [id] {
+      scroll-margin-top: 86px;
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      font-family: var(--font-stack);
+      line-height: 1.65;
+      font-size: 16px;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .glow-layer {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+      background:
+        radial-gradient(circle at 12% 14%, rgba(255, 209, 102, 0.10) 0%, transparent 40%),
+        radial-gradient(circle at 86% 24%, rgba(6, 214, 160, 0.09) 0%, transparent 42%),
+        radial-gradient(circle at 50% 82%, rgba(77, 124, 254, 0.10) 0%, transparent 48%);
+    }
+
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 24px;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Sticky Header */
+    header.site-header {
+      position: sticky;
+      top: 0;
+      background: rgba(14, 16, 38, 0.88);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border-subtle);
+      z-index: 100;
+      padding: 14px 0;
+    }
+
+    .header-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .brand-logo {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--bg-main);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: 0 0 20px var(--primary-glow);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      flex-shrink: 0;
+    }
+
+    .logo-bar {
+      height: 5px;
+      border-radius: 2px;
+    }
+
+    .logo-bar.top {
+      width: 18px;
+      background: var(--primary);
+      transform: translateX(3px);
+    }
+
+    .logo-bar.mid {
+      width: 24px;
+      background: var(--accent);
+      transform: translateX(-2px);
+    }
+
+    .logo-bar.bot {
+      width: 28px;
+      background: var(--coral);
+    }
+
+    .brand-text h1 {
+      font-size: 1.25rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      background: linear-gradient(135deg, #ffffff 35%, #ffd166 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      line-height: 1.15;
+    }
+
+    .brand-text span {
+      display: block;
+      font-size: 0.72rem;
+      color: var(--accent);
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    nav.nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+
+    nav.nav-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.2s ease;
+    }
+
+    nav.nav-links a:hover {
+      color: #ffffff;
+    }
+
+    nav.nav-links .policy-btn {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-deep) 100%);
+      color: #151833;
+      padding: 8px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.86rem;
+      box-shadow: 0 4px 16px var(--primary-glow);
+      transition: transform 0.15s ease;
+    }
+
+    nav.nav-links .policy-btn:hover {
+      color: #151833;
+      transform: translateY(-1px);
+    }
+
+    /* Hero */
+    section.hero {
+      position: relative;
+      padding: 58px 0 42px;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    #blocksCanvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.7;
+    }
+
+    .hero-content-wrap {
+      position: relative;
+      z-index: 2;
+    }
+
+    .ticker-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(27, 32, 68, 0.88);
+      border: 1px solid var(--border-subtle);
+      border-radius: 999px;
+      padding: 7px 16px;
+      margin-bottom: 18px;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      min-height: 36px;
+    }
+
+    .ticker-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 10px var(--accent);
+      animation: pulse 1.8s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%,
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+      50% {
+        opacity: 0.45;
+        transform: scale(0.85);
+      }
+    }
+
+    .ticker-cursor {
+      display: inline-block;
+      width: 2px;
+      height: 14px;
+      background: var(--primary);
+      animation: blink 0.9s step-end infinite;
+    }
+
+    @keyframes blink {
+      50% {
+        opacity: 0;
+      }
+    }
+
+    .badge-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 209, 102, 0.12);
+      border: 1px solid rgba(255, 209, 102, 0.35);
+      color: var(--primary);
+      border-radius: 999px;
+      padding: 6px 16px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    .hero-title {
+      font-size: clamp(2rem, 4.5vw, 3.3rem);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      max-width: 820px;
+      margin: 0 auto 16px;
+      background: linear-gradient(135deg, #ffffff 30%, #ffd166 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-subtitle {
+      font-size: 1.04rem;
+      color: var(--text-muted);
+      max-width: 680px;
+      margin: 0 auto 38px;
+      line-height: 1.7;
+    }
+
+    /* Interactive Stage Card with Floating Chips */
+    .stage-wrap {
+      position: relative;
+      max-width: 780px;
+      margin: 0 auto 48px;
+    }
+
+    .stage-card {
+      background: linear-gradient(180deg, #11142b 0%, #1d224a 55%, #151833 100%);
+      border: 1px solid var(--border-subtle);
+      border-radius: 24px;
+      padding: 42px 24px;
+      box-shadow: 0 22px 50px rgba(0, 0, 0, 0.45);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .tower-preview {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .tower-block {
+      height: 22px;
+      border-radius: 6px;
+      box-shadow: inset 0 4px 0 rgba(255, 255, 255, 0.24),
+        inset 0 -3px 0 rgba(0, 0, 0, 0.16);
+    }
+
+    .tower-block.moving {
+      width: 118px;
+      background: #ff6b6b;
+      animation: slideBlock 2.6s ease-in-out infinite alternate;
+      margin-bottom: 10px;
+    }
+
+    @keyframes slideBlock {
+      from {
+        transform: translateX(-64px);
+      }
+      to {
+        transform: translateX(64px);
+      }
+    }
+
+    .floating-chip {
+      position: absolute;
+      background: rgba(27, 32, 68, 0.94);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 999px;
+      padding: 8px 15px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text-main);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+      animation: floatChip 4.6s ease-in-out infinite;
+      z-index: 3;
+      white-space: nowrap;
+    }
+
+    .floating-chip.chip-1 {
+      top: 26px;
+      left: -20px;
+    }
+
+    .floating-chip.chip-2 {
+      bottom: 24px;
+      left: -18px;
+      animation-delay: 1.4s;
+    }
+
+    .floating-chip.chip-3 {
+      top: 26px;
+      right: -20px;
+      animation-delay: 0.8s;
+    }
+
+    .floating-chip.chip-4 {
+      bottom: 24px;
+      right: -18px;
+      animation-delay: 2.1s;
+    }
+
+    @keyframes floatChip {
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-7px);
+      }
+    }
+
+    @media (max-width: 960px) {
+      .floating-chip {
+        display: none;
+      }
+    }
+
+    /* Fade-in Animations */
+    .fade-in-up {
+      opacity: 0;
+      transform: translateY(16px);
+      animation: fadeInUp 0.65s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .delay-1 {
+      animation-delay: 0.08s;
+    }
+    .delay-2 {
+      animation-delay: 0.18s;
+    }
+    .delay-3 {
+      animation-delay: 0.28s;
+    }
+    .delay-4 {
+      animation-delay: 0.38s;
+    }
+
+    @keyframes fadeInUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Summary Pillars */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+      gap: 18px;
+      margin-bottom: 42px;
+    }
+
+    .pillar-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 22px;
+      text-align: left;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .pillar-card:hover {
+      transform: translateY(-2px);
+      border-color: rgba(255, 209, 102, 0.45);
+    }
+
+    .pillar-card h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: #ffffff;
+    }
+
+    .pillar-card p {
+      font-size: 0.87rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    /* Download Card */
+    section.download-section {
+      padding: 10px 0 56px;
+    }
+
+    .download-card {
+      background: linear-gradient(135deg, rgba(27, 32, 68, 0.96) 0%, rgba(36, 42, 85, 0.96) 100%);
+      border: 1px solid var(--border-subtle);
+      border-radius: 24px;
+      padding: 36px 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.4);
+    }
+
+    .download-card::before {
+      content: '';
+      position: absolute;
+      top: -60px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 420px;
+      height: 170px;
+      background: radial-gradient(circle, var(--primary-glow) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .download-badge {
+      display: inline-flex;
+      align-items: center;
+      background: rgba(6, 214, 160, 0.14);
+      border: 1px solid rgba(6, 214, 160, 0.35);
+      color: var(--accent);
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 14px;
+    }
+
+    .download-card h2 {
+      font-size: 1.9rem;
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 10px;
+    }
+
+    .download-card p {
+      font-size: 0.98rem;
+      color: var(--text-muted);
+      max-width: 600px;
+      margin-bottom: 22px;
+    }
+
+    .store-note {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(14, 16, 38, 0.7);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 14px;
+      padding: 12px 24px;
+      color: var(--primary);
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    /* Screenshots Gallery */
+    section.screenshots-section {
+      padding: 46px 0 68px;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 34px;
+    }
+
+    .section-header h2 {
+      font-size: 1.95rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    .section-header p {
+      font-size: 0.96rem;
+      color: var(--text-muted);
+      max-width: 620px;
+      margin: 0 auto;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .screenshot-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 18px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      cursor: pointer;
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .screenshot-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--border-accent);
+      box-shadow: 0 12px 30px rgba(255, 209, 102, 0.15);
+    }
+
+    .screenshot-img-box {
+      width: 100%;
+      background: var(--bg-main);
+      aspect-ratio: 9 / 19;
+      overflow: hidden;
+    }
+
+    .screenshot-img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+
+    .screenshot-card:hover .screenshot-img-box img {
+      transform: scale(1.02);
+    }
+
+    .screenshot-info {
+      padding: 14px 16px;
+      text-align: left;
+    }
+
+    .screenshot-tag {
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--primary);
+      margin-bottom: 4px;
+      display: block;
+    }
+
+    .screenshot-info h4 {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 4px;
+    }
+
+    .screenshot-info p {
+      font-size: 0.81rem;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+    /* Lightbox */
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(5, 6, 15, 0.94);
+      backdrop-filter: blur(10px);
+      z-index: 1000;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .lightbox.active {
+      display: flex;
+    }
+
+    .lightbox-content {
+      max-width: 90vw;
+      max-height: 90vh;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .lightbox-content img {
+      max-width: 100%;
+      max-height: 82vh;
+      border-radius: 16px;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.8);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .lightbox-caption {
+      margin-top: 12px;
+      color: var(--text-main);
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-align: center;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: -44px;
+      right: 0;
+      background: rgba(255, 255, 255, 0.16);
+      border: none;
+      color: #ffffff;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Privacy Policy Document */
+    section.policy-section {
+      padding: 50px 0 80px;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .policy-doc-container {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 24px;
+      padding: 44px;
+      box-shadow: 0 10px 36px rgba(0, 0, 0, 0.4);
+    }
+
+    .policy-header {
+      border-bottom: 1px solid var(--border-subtle);
+      padding-bottom: 24px;
+      margin-bottom: 30px;
+    }
+
+    .policy-header h2 {
+      font-size: 2.05rem;
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 10px;
+    }
+
+    .policy-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 20px;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    .policy-meta strong {
+      color: var(--primary);
+    }
+
+    .policy-meta code,
+    .policy-content code {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 1px 6px;
+      border-radius: 6px;
+      font-size: 0.88em;
+      color: #fde68a;
+    }
+
+    .policy-content h3 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin: 30px 0 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .policy-content h3::before {
+      content: '';
+      display: inline-block;
+      width: 4px;
+      height: 18px;
+      background: var(--primary);
+      border-radius: 2px;
+    }
+
+    .policy-content p {
+      color: var(--text-muted);
+      margin-bottom: 13px;
+      line-height: 1.7;
+      font-size: 0.95rem;
+    }
+
+    .policy-content ul {
+      margin: 0 0 16px 22px;
+      color: var(--text-muted);
+      font-size: 0.94rem;
+    }
+
+    .policy-content li {
+      margin-bottom: 8px;
+      line-height: 1.6;
+    }
+
+    .policy-content a {
+      color: var(--primary);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .callout-box {
+      background: rgba(255, 209, 102, 0.09);
+      border: 1px solid rgba(255, 209, 102, 0.3);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin: 18px 0 22px;
+      font-size: 0.94rem;
+      color: var(--text-main);
+    }
+
+    .contact-box {
+      background: rgba(6, 214, 160, 0.09);
+      border: 1px solid rgba(6, 214, 160, 0.32);
+      border-radius: 12px;
+      padding: 22px;
+      margin: 20px 0 4px;
+      font-size: 0.95rem;
+      line-height: 1.8;
+    }
+
+    /* Data Safety Table */
+    .data-table-wrapper {
+      overflow-x: auto;
+      margin: 20px 0;
+    }
+
+    table.data-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.88rem;
+    }
+
+    table.data-table th,
+    table.data-table td {
+      padding: 13px 15px;
+      border: 1px solid var(--border-subtle);
+      vertical-align: top;
+    }
+
+    table.data-table th {
+      background: var(--bg-surface);
+      color: #ffffff;
+      font-weight: 700;
+    }
+
+    table.data-table td {
+      color: var(--text-muted);
+    }
+
+    table.data-table tr:nth-child(even) {
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    .status-tag {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      white-space: nowrap;
+    }
+
+    .status-tag.none {
+      background: var(--success-bg);
+      color: var(--success);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+    }
+
+    .status-tag.yes {
+      background: var(--warn-bg);
+      color: var(--warn);
+      border: 1px solid rgba(245, 158, 11, 0.4);
+    }
+
+    .status-tag.local {
+      background: rgba(77, 124, 254, 0.16);
+      color: #93b4ff;
+      border: 1px solid rgba(77, 124, 254, 0.4);
+    }
+
+    /* Footer */
+    footer.site-footer {
+      border-top: 1px solid var(--border-subtle);
+      background: #080a19;
+      padding: 38px 0;
+      text-align: center;
+      font-size: 0.86rem;
+      color: var(--text-dim);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 18px;
+      margin-bottom: 14px;
+    }
+
+    .footer-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    .footer-links a:hover {
+      color: #ffffff;
+    }
+
+    @media (max-width: 768px) {
+      .policy-doc-container {
+        padding: 24px 18px;
+      }
+
+      nav.nav-links a:not(.policy-btn) {
+        display: none;
+      }
+
+      .stage-card {
+        padding: 32px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="glow-layer"></div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-content">
+      <a href="#overview" class="brand-group">
+        <div class="brand-logo" aria-hidden="true">
+          <div class="logo-bar top"></div>
+          <div class="logo-bar mid"></div>
+          <div class="logo-bar bot"></div>
+        </div>
+        <div class="brand-text">
+          <h1>Stacko</h1>
+          <span>One-Tap Tower Stacking Game</span>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#overview">Overview</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#data-safety">Data Safety</a>
+        <a href="#contact">Contact</a>
+        <a href="#privacy-policy" class="policy-btn">Privacy Policy</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero / Overview -->
+  <section class="hero" id="overview">
+    <canvas id="blocksCanvas"></canvas>
+
+    <div class="container hero-content-wrap">
+      <div class="ticker-wrap fade-in-up delay-1">
+        <span class="ticker-dot"></span>
+        <span id="statusTickerText">60 FPS Skia Graphics Engine ready...</span>
+        <span class="ticker-cursor"></span>
+      </div>
+
+      <div class="badge-pill fade-in-up delay-2">
+        <span>No Account Required &bull; Local Scores &bull; Google UMP Consent</span>
+      </div>
+
+      <h1 class="hero-title fade-in-up delay-2">Tap to Drop. Stack It High.</h1>
+      <p class="hero-subtitle fade-in-up delay-3">
+        Stacko is a fast, crisp one-tap tower stacking arcade game for Android and iOS.
+        Line up moving blocks, chain Perfect combos, beat today&rsquo;s Daily Challenge,
+        and keep full control over your privacy choices.
+      </p>
+
+      <div class="stage-wrap fade-in-up delay-4">
+        <div class="floating-chip chip-1">&#9889; 60 FPS Skia Engine</div>
+        <div class="floating-chip chip-2">&#127942; Daily Challenge</div>
+        <div class="floating-chip chip-3">&#10024; Perfect Combos</div>
+        <div class="floating-chip chip-4">&#128274; No Account Needed</div>
+
+        <div class="stage-card" aria-hidden="true">
+          <div class="tower-preview">
+            <div class="tower-block moving"></div>
+            <div class="tower-block" style="width: 118px; background: #ec4899;"></div>
+            <div class="tower-block" style="width: 136px; background: #8b5cf6;"></div>
+            <div class="tower-block" style="width: 150px; background: #4d7cfe;"></div>
+            <div class="tower-block" style="width: 168px; background: #11b5e4;"></div>
+            <div class="tower-block" style="width: 186px; background: #06d6a0;"></div>
+            <div class="tower-block" style="width: 204px; background: #ffd166;"></div>
+            <div class="tower-block" style="width: 220px; background: #ff8e53;"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Summary Pillars -->
+      <div class="pillars-grid">
+        <div class="pillar-card">
+          <h3>&#128241; Local Score Storage</h3>
+          <p>
+            Classic and Daily Challenge best scores, plus your SFX and haptic preferences,
+            are saved strictly on your device using MMKV. No developer servers.
+          </p>
+        </div>
+        <div class="pillar-card">
+          <h3>&#128683; Zero Account Required</h3>
+          <p>
+            No sign-up, login, email, phone number, contacts, camera, or microphone access.
+            Open the app and play immediately.
+          </p>
+        </div>
+        <div class="pillar-card">
+          <h3>&#128737;&#65039; UMP Consent Controls</h3>
+          <p>
+            Uses Google&rsquo;s User Messaging Platform to ask for ad consent where required
+            by law, plus an in-app <em>Privacy settings</em> link to update choices anytime.
+          </p>
+        </div>
+        <div class="pillar-card">
+          <h3>&#127918; Respectful Ad Rules</h3>
+          <p>
+            Zero ads during active gameplay. Banner appears on Home only, interstitials
+            show every 3rd game over, and rewarded continues are always optional.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Google Play Section -->
+  <section class="download-section" id="download">
+    <div class="container">
+      <div class="download-card">
+        <div class="download-badge">Android Release &bull; com.stacko</div>
+        <h2>Play Stacko on Android</h2>
+        <p>
+          Version 1.0.0 is built with React Native&rsquo;s New Architecture and Skia for
+          smooth 60 FPS one-tap gameplay.
+        </p>
+        <div class="store-note">
+          &#128640; Google Play listing link will be added here upon launch
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screenshots Gallery -->
+  <section class="screenshots-section" id="screenshots">
+    <div class="container">
+      <div class="section-header">
+        <h2>App Screenshots &amp; Interface</h2>
+        <p>Explore Stacko&rsquo;s dark navy arcade theme, smooth beveled blocks, and minimal HUD.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div
+          class="screenshot-card"
+          onclick="openLightbox('./assets/images/screenshot-home.png', 'Stacko Home Screen — Classic Best, Daily Challenge & Audio Toggles')"
+        >
+          <div class="screenshot-img-box">
+            <img src="./assets/images/screenshot-home.png" alt="Stacko Home Screen" loading="lazy" />
+          </div>
+          <div class="screenshot-info">
+            <span class="screenshot-tag">Home Screen</span>
+            <h4>Clean Arcade Hub</h4>
+            <p>Play Classic or Daily Challenge, view best scores, and toggle SFX/haptics.</p>
+          </div>
+        </div>
+
+        <div
+          class="screenshot-card"
+          onclick="openLightbox('./assets/images/screenshot-game-start.png', 'Stacko Gameplay — Alignment Guide & Atmospheric Gradient')"
+        >
+          <div class="screenshot-img-box">
+            <img src="./assets/images/screenshot-game-start.png" alt="Stacko Gameplay Start" loading="lazy" />
+          </div>
+          <div class="screenshot-info">
+            <span class="screenshot-tag">Core Gameplay</span>
+            <h4>One-Tap Precision</h4>
+            <p>Zero ads during play. Atmospheric depth with a subtle alignment guide.</p>
+          </div>
+        </div>
+
+        <div
+          class="screenshot-card"
+          onclick="openLightbox('./assets/images/screenshot-tower.png', 'Stacko Active Tower — Vibrant Color Sequence & Overhang Slicing')"
+        >
+          <div class="screenshot-img-box">
+            <img src="./assets/images/screenshot-tower.png" alt="Stacko Tower Stack" loading="lazy" />
+          </div>
+          <div class="screenshot-info">
+            <span class="screenshot-tag">Tower Stacking</span>
+            <h4>Slice &amp; Rise</h4>
+            <p>Overhanging pieces slice away cleanly as the camera rises with your tower.</p>
+          </div>
+        </div>
+
+        <div
+          class="screenshot-card"
+          onclick="openLightbox('./assets/images/screenshot-gameover.png', 'Stacko Game Over — Score, Best Score & Quick Replay')"
+        >
+          <div class="screenshot-img-box">
+            <img src="./assets/images/screenshot-gameover.png" alt="Stacko Game Over Screen" loading="lazy" />
+          </div>
+          <div class="screenshot-info">
+            <span class="screenshot-tag">Game Over</span>
+            <h4>Instant Replay</h4>
+            <p>Clear score &amp; best breakdown with optional rewarded continue once per run.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightboxModal" onclick="closeLightbox(event)">
+    <div class="lightbox-content">
+      <button class="lightbox-close" onclick="closeLightbox(event)" aria-label="Close">&times;</button>
+      <img id="lightboxImg" src="" alt="Screenshot preview" />
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+  </div>
+
+  <!-- Official Privacy Policy Document -->
+  <section class="policy-section" id="privacy-policy">
+    <div class="container">
+      <div class="policy-doc-container">
+        <div class="policy-header">
+          <h2>Privacy Policy for Stacko</h2>
+          <div class="policy-meta">
+            <span><strong>Effective Date:</strong> December 23, 2026</span>
+            <span><strong>Application Name:</strong> Stacko</span>
+            <span><strong>Android Package:</strong> <code>com.stacko</code> (v1.0.0)</span>
+            <span><strong>Developer:</strong> Blue Sky Technologies</span>
+            <span><strong>Contact:</strong> <code>blueskytechnologies06@gmail.com</code></span>
+          </div>
+        </div>
+
+        <div class="policy-content">
+          <div class="callout-box">
+            <strong>Privacy Summary:</strong> Stacko has <strong>no account system and no developer backend server</strong>.
+            Your game scores and audio/haptic preferences stay locally on your device. The app displays
+            ads served by <strong>Google AdMob</strong>, which may collect device and advertising data as
+            disclosed below and in accordance with your regional consent choices.
+          </div>
+
+          <h3>1. Introduction &amp; Core Principles</h3>
+          <p>
+            This Privacy Policy explains how <strong>Blue Sky Technologies</strong> (&ldquo;we&rdquo;,
+            &ldquo;our&rdquo;, or &ldquo;us&rdquo;) handles information when you use the
+            <strong>Stacko</strong> mobile game (Android package: <code>com.stacko</code>; iOS release
+            planned). We are committed to clear, honest disclosure of every piece of data used by the app.
+          </p>
+
+          <h3>2. Information Stored Locally on Your Device</h3>
+          <p>
+            Stacko stores gameplay progress and preferences strictly within the app&rsquo;s private local
+            storage (using <code>react-native-mmkv</code>). This data is never uploaded to Blue Sky
+            Technologies:
+          </p>
+          <ul>
+            <li><strong>Classic Best Score:</strong> Your highest score in Classic mode.</li>
+            <li><strong>Daily Challenge Best Score:</strong> Your highest score per UTC calendar date (<code>YYYY-MM-DD</code>).</li>
+            <li><strong>Game-Over Counter:</strong> A local counter used only to enforce interstitial ad spacing (every 3rd game over).</li>
+            <li><strong>Audio &amp; Haptic Settings:</strong> Your on/off choices for sound effects (SFX) and haptic feedback.</li>
+          </ul>
+          <p>
+            Clearing app storage in your device settings or uninstalling Stacko permanently deletes all
+            locally stored data.
+          </p>
+
+          <h3>3. Information We Do Not Collect</h3>
+          <p>Stacko does <strong>not</strong> ask for, access, or collect:</p>
+          <ul>
+            <li>Name, email address, phone number, username, or account credentials</li>
+            <li>Photos, media, documents, contacts, camera, or microphone input</li>
+            <li>Precise GPS location</li>
+            <li>Payment or financial information (there are no in-app purchases)</li>
+          </ul>
+
+          <h3>4. Advertising (Google AdMob)</h3>
+          <p>
+            Stacko displays ads provided by <strong>Google AdMob</strong> (Google LLC) to keep the game
+            free to play:
+          </p>
+          <ul>
+            <li><strong>Banner Ad:</strong> Displayed on the Home screen only (never during gameplay).</li>
+            <li><strong>Interstitial Ad:</strong> Shown at most after every 3rd game over, never during play, and never immediately after a rewarded ad.</li>
+            <li><strong>Rewarded Video Ad:</strong> Optional &ldquo;Watch ad to continue&rdquo; on Game Over (once per run, restores the last block width only when completed).</li>
+          </ul>
+          <p>
+            To serve, measure, limit frequency, prevent fraud, and (where permitted by law and your
+            consent) personalize ads, the Google Mobile Ads SDK may automatically collect and process:
+          </p>
+          <ul>
+            <li>Advertising identifiers (Android Advertising ID / AAID, or iOS IDFA if authorized)</li>
+            <li>IP address (which may be used to estimate approximate location)</li>
+            <li>Device and app metadata (device model, OS version, app version)</li>
+            <li>App/ad interaction events (ad impressions, clicks, video completion)</li>
+            <li>Diagnostics and performance metrics related to ad delivery</li>
+          </ul>
+          <p>Learn more directly from Google:</p>
+          <ul>
+            <li>
+              <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer"
+                >Google Privacy Policy</a
+              >
+            </li>
+            <li>
+              <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer"
+                >How Google Uses Information from Sites &amp; Apps</a
+              >
+            </li>
+          </ul>
+
+          <h3>5. Consent &amp; Privacy Choices</h3>
+          <ul>
+            <li>
+              <strong>Google UMP Consent Dialog:</strong> Where required by law (EEA, UK, Switzerland,
+              and applicable US states), Stacko runs Google&rsquo;s User Messaging Platform consent flow
+              <em>before</em> initializing the AdMob SDK (with app measurement delayed until consent is gathered).
+            </li>
+            <li>
+              <strong>In-App Privacy Settings:</strong> When required in your region, a
+              <em>&ldquo;Privacy settings&rdquo;</em> link appears on the Home screen so you can review or
+              change your consent choices at any time.
+            </li>
+            <li>
+              <strong>iOS App Tracking Transparency (ATT):</strong> On iOS builds, Stacko requests user
+              permission via Apple&rsquo;s ATT prompt before accessing the IDFA.
+            </li>
+            <li>
+              <strong>Device Controls:</strong> You can reset or limit personalized advertising directly in
+              your OS settings (Android: <em>Settings &rarr; Privacy &rarr; Ads</em>; iOS:
+              <em>Settings &rarr; Privacy &amp; Security &rarr; Tracking</em>).
+            </li>
+          </ul>
+
+          <h3 id="data-safety">6. Google Play Data Safety Compliance</h3>
+          <p>
+            Summary matching Google Play Console&rsquo;s Data Safety disclosures for
+            <strong>Stacko (<code>com.stacko</code>)</strong>:
+          </p>
+
+          <div class="data-table-wrapper">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Data Category</th>
+                  <th>Collected?</th>
+                  <th>Shared with 3rd Parties?</th>
+                  <th>Purpose &amp; Processing Mode</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Game Scores &amp; Preferences</strong><br /><small style="color: var(--text-dim);">MMKV local storage</small></td>
+                  <td><span class="status-tag none">No</span></td>
+                  <td><span class="status-tag none">No</span></td>
+                  <td><span class="status-tag local">100% On-Device Only</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Personal Info (Name, Email, Contacts)</strong></td>
+                  <td><span class="status-tag none">No</span></td>
+                  <td><span class="status-tag none">No</span></td>
+                  <td><span class="status-tag none">Not Collected / No Account</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Photos, Audio, Camera, Files</strong></td>
+                  <td><span class="status-tag none">No</span></td>
+                  <td><span class="status-tag none">No</span></td>
+                  <td><span class="status-tag none">Not Accessed</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Precise Location (GPS)</strong></td>
+                  <td><span class="status-tag none">No</span></td>
+                  <td><span class="status-tag none">No</span></td>
+                  <td><span class="status-tag none">Not Accessed</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Approximate Location (IP-derived)</strong><br /><small style="color: var(--text-dim);">Google AdMob SDK</small></td>
+                  <td><span class="status-tag yes">Yes</span></td>
+                  <td><span class="status-tag yes">Yes (Google)</span></td>
+                  <td>Advertising, Fraud Prevention, Compliance</td>
+                </tr>
+                <tr>
+                  <td><strong>Device or Other IDs (AAID / IDFA)</strong><br /><small style="color: var(--text-dim);">Google AdMob SDK</small></td>
+                  <td><span class="status-tag yes">Yes</span></td>
+                  <td><span class="status-tag yes">Yes (Google)</span></td>
+                  <td>Advertising, Consent &amp; Frequency Capping</td>
+                </tr>
+                <tr>
+                  <td><strong>App Interactions (Ad Events)</strong><br /><small style="color: var(--text-dim);">Google AdMob SDK</small></td>
+                  <td><span class="status-tag yes">Yes</span></td>
+                  <td><span class="status-tag yes">Yes (Google)</span></td>
+                  <td>Advertising Performance &amp; Reward Verification</td>
+                </tr>
+                <tr>
+                  <td><strong>Diagnostics &amp; Ad Crash Logs</strong><br /><small style="color: var(--text-dim);">Google AdMob SDK</small></td>
+                  <td><span class="status-tag yes">Yes</span></td>
+                  <td><span class="status-tag yes">Yes (Google)</span></td>
+                  <td>SDK Stability, Performance &amp; Fraud Prevention</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>7. Hardware Permissions</h3>
+          <p>Stacko requests only the minimal Android permissions required for gameplay and ads:</p>
+          <ul>
+            <li><strong><code>INTERNET</code>:</strong> Used to load Google AdMob ads and UMP consent forms. The core stacking game continues to work even when offline.</li>
+            <li><strong><code>VIBRATE</code>:</strong> Used solely for optional haptic feedback on block drops, Perfect combos, and button taps (can be toggled off on the Home screen).</li>
+          </ul>
+          <p>
+            No Camera, Microphone, Contacts, Location, or External Storage permissions are requested.
+          </p>
+
+          <h3>8. Children&rsquo;s Privacy (COPPA &amp; GDPR-K)</h3>
+          <p>
+            Stacko is not directed toward children under 13 (or the applicable minimum age in your
+            country). We do not knowingly collect personal information from children. If you believe a
+            child has shared personal information through third-party ad services used in the app,
+            please contact us and we will assist promptly.
+          </p>
+
+          <h3>9. Data Retention, Deletion &amp; Policy Updates</h3>
+          <p>
+            Local gameplay data remains on your device until you clear app storage or uninstall Stacko.
+            Data processed by Google AdMob is retained and protected according to Google&rsquo;s privacy
+            and security policies. If we update this Privacy Policy, the revised version will be posted
+            here with an updated effective date.
+          </p>
+
+          <h3 id="contact">10. Contact Information &amp; Inquiries</h3>
+          <p>
+            If you have questions, feedback, or privacy requests regarding Stacko, please contact us:
+          </p>
+          <div class="contact-box">
+            <strong>Stacko Privacy &amp; Support</strong><br />
+            Developer: <strong>Blue Sky Technologies</strong><br />
+            Official Contact Email:
+            <a href="mailto:blueskytechnologies06@gmail.com">blueskytechnologies06@gmail.com</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-links">
+        <a href="#overview">Back to Top</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#privacy-policy">Privacy Policy</a>
+        <a href="#data-safety">Data Safety</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p>&copy; 2026 Stacko &bull; Blue Sky Technologies. All rights reserved.</p>
+      <p style="margin-top: 6px; font-size: 0.78rem; color: #5f6899;">
+        Contact: blueskytechnologies06@gmail.com &bull; com.stacko
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    function openLightbox(src, caption) {
+      var modal = document.getElementById('lightboxModal');
+      var img = document.getElementById('lightboxImg');
+      var cap = document.getElementById('lightboxCaption');
+      img.src = src;
+      cap.textContent = caption || '';
+      modal.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox(event) {
+      if (
+        event.target.id === 'lightboxModal' ||
+        event.target.classList.contains('lightbox-close')
+      ) {
+        var modal = document.getElementById('lightboxModal');
+        modal.classList.remove('active');
+        document.body.style.overflow = '';
+      }
+    }
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') {
+        var modal = document.getElementById('lightboxModal');
+        if (modal.classList.contains('active')) {
+          modal.classList.remove('active');
+          document.body.style.overflow = '';
+        }
+      }
+    });
+
+    // Smooth scroll to top for Overview / logo links
+    document.querySelectorAll('a[href="#overview"]').forEach(function (link) {
+      link.addEventListener('click', function (e) {
+        e.preventDefault();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        if (history.pushState) {
+          history.pushState(null, null, '#overview');
+        }
+      });
+    });
+
+    // Ambient floating Stacko block particles background
+    (function initBlocksCanvas() {
+      var canvas = document.getElementById('blocksCanvas');
+      if (!canvas) return;
+      var ctx = canvas.getContext('2d');
+      var palette = ['#FFD166', '#06D6A0', '#FF6B6B', '#4D7CFE', '#8B5CF6', '#11B5E4'];
+      var width = 0;
+      var height = 0;
+      var blocks = [];
+      var animId = null;
+      var isVisible = true;
+
+      function resize() {
+        var parent = canvas.parentElement;
+        width = canvas.width = parent.offsetWidth;
+        height = canvas.height = parent.offsetHeight;
+      }
+
+      resize();
+      window.addEventListener('resize', resize);
+
+      var count = Math.min(Math.floor(width / 55), 22);
+      for (var i = 0; i < count; i += 1) {
+        blocks.push({
+          x: Math.random() * width,
+          y: Math.random() * height,
+          w: 16 + Math.random() * 28,
+          h: 8 + Math.random() * 8,
+          vy: 0.18 + Math.random() * 0.32,
+          color: palette[i % palette.length],
+          alpha: 0.1 + Math.random() * 0.14,
+        });
+      }
+
+      function draw() {
+        if (!isVisible) return;
+        ctx.clearRect(0, 0, width, height);
+
+        for (var i = 0; i < blocks.length; i += 1) {
+          var b = blocks[i];
+          b.y -= b.vy;
+          if (b.y + b.h < 0) {
+            b.y = height + b.h;
+            b.x = Math.random() * width;
+          }
+          ctx.globalAlpha = b.alpha;
+          ctx.fillStyle = b.color;
+          ctx.beginPath();
+          if (typeof ctx.roundRect === 'function') {
+            ctx.roundRect(b.x, b.y, b.w, b.h, 3);
+          } else {
+            ctx.rect(b.x, b.y, b.w, b.h);
+          }
+          ctx.fill();
+        }
+        ctx.globalAlpha = 1;
+        animId = requestAnimationFrame(draw);
+      }
+
+      draw();
+
+      if ('IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              isVisible = entry.isIntersecting;
+              if (isVisible) {
+                cancelAnimationFrame(animId);
+                draw();
+              }
+            });
+          },
+          { threshold: 0.08 }
+        );
+        observer.observe(canvas);
+      }
+    })();
+
+    // Status typing ticker
+    (function initStatusTicker() {
+      var tickerEl = document.getElementById('statusTickerText');
+      if (!tickerEl) return;
+
+      var phrases = [
+        '60 FPS Skia Graphics Engine: Smooth one-tap stacking',
+        'Local MMKV Storage: Best scores stay on your device',
+        'Daily Challenge: Date-seeded speed pattern worldwide',
+        'Google UMP Consent: Privacy controls built in',
+        'Zero Ads During Play: Uninterrupted focus every run',
+      ];
+
+      var phraseIdx = 0;
+      var charIdx = 0;
+      var isDeleting = false;
+
+      function type() {
+        var current = phrases[phraseIdx];
+        var delay = 55;
+        if (isDeleting) {
+          tickerEl.textContent = current.substring(0, charIdx - 1);
+          charIdx -= 1;
+          delay = 22;
+        } else {
+          tickerEl.textContent = current.substring(0, charIdx + 1);
+          charIdx += 1;
+          delay = 38;
+        }
+
+        if (!isDeleting && charIdx === current.length) {
+          isDeleting = true;
+          delay = 2200;
+        } else if (isDeleting && charIdx === 0) {
+          isDeleting = false;
+          phraseIdx = (phraseIdx + 1) % phrases.length;
+          delay = 380;
+        }
+
+        setTimeout(type, delay);
+      }
+
+      setTimeout(type, 650);
+    })();
+  </script>
+</body>
+</html>
